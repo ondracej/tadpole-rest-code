@@ -9,12 +9,15 @@ authors:
   - family-names: Ondracek
     given-names: Janie M.
     affiliation: Technical University of Munich
+    orcid: "https://orcid.org/0000-0002-4570-447X"
   - family-names: Yeow
     given-names: Isaac Han Wei
     affiliation: Technical University of Munich
+    orcid: "https://orcid.org/0009-0001-3193-9980"
   - family-names: Otba
     given-names: Khaled
     affiliation: Technical University of Munich
+    orcid: "https://orcid.org/0009-0000-4226-2779"
 preferred-citation:
   type: article
   title: "Rest, darkness and disturbance by neighbors in group-living Xenopus laevis tadpoles"
@@ -22,7 +25,10 @@ preferred-citation:
   authors:
     - family-names: Yeow
       given-names: Isaac Han Wei
+      orcid: "https://orcid.org/0009-0001-3193-9980"
     - family-names: Otba
       given-names: Khaled
+      orcid: "https://orcid.org/0009-0000-4226-2779"
     - family-names: Ondracek
       given-names: Janie M.
+      orcid: "https://orcid.org/0000-0002-4570-447X"
