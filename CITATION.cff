@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Analysis code for: Rest, darkness and disturbance by neighbors in group-living Xenopus laevis tadpoles"
+repository-code: "https://github.com/ondracej/tadpole-rest-code"
+version: 1.1.1
+date-released: 2026-12-22
+license: MIT
+authors:
+  - family-names: Ondracek
+    given-names: Janie M.
+    affiliation: Technical University of Munich
+  - family-names: Yeow
+    given-names: Isaac Han Wei
+    affiliation: Technical University of Munich
+  - family-names: Otba
+    given-names: Khaled
+    affiliation: Technical University of Munich
+preferred-citation:
+  type: article
+  title: "Rest, darkness and disturbance by neighbors in group-living Xenopus laevis tadpoles"
+  journal: "Journal of Experimental Biology"
+  authors:
+    - family-names: Yeow
+      given-names: Isaac Han Wei
+    - family-names: Otba
+      given-names: Khaled
+    - family-names: Ondracek
+      given-names: Janie M.
