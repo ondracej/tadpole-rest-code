@@ -4,7 +4,7 @@ MATLAB code for all analyses, tables and figures of
 
 > Yeow, I. H. W., Otba, K. and Ondracek, J. M. ([year]). Rest, darkness and disturbance by neighbors in group-living *Xenopus laevis* tadpoles. *J. Exp. Biol.* [volume, article number]. doi:[DOI]
 
-Code: https://github.com/ondracej/tadpole-rest-code, archived at https://doi.org/[Zenodo DOI] · Data: G-Node GIN, https://doi.org/[GIN DOI]
+Code: https://github.com/ondracej/tadpole-rest-code, archived at https://doi.org/10.5281/zenodo.25530540 · Data: G-Node GIN, https://doi.org/[GIN DOI]
 
 ## Requirements
 
